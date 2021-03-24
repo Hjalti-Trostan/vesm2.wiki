@@ -1,6 +1,6 @@
-Kóði:
+**### Kóði:**
 
-#liður 1
+**#liður 1**
 
 const int ledPin = 13;
 
@@ -20,7 +20,7 @@ void loop() {
 
 int ldrStatus = analogRead(ldrPin);
 
-if (ldrStatus <= 200) {
+if (ldrStatus <= 600) {
 
 digitalWrite(ledPin, HIGH);
 
