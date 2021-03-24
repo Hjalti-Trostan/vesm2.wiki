@@ -45,3 +45,9 @@ Serial.println(ldrStatus);
 **#liður 1**
 
 Duty Cycle er sú prósenta sem rafmerki er í gangi. Td ef þú ert með 1 sek púls og þú ert með 50% duty cycle er rafmerkið á í .5 sek og af í .5 sek og ef duty cyle er 70% er rafmagnið á í .7 sek... so on and so forth
+
+**#liður 2**
+
+#hluti 1
+
+Sensorinn er frekar nákvæmur með aðeins 3mm, plús eða mínus 
