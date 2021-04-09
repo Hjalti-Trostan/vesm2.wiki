@@ -16,3 +16,8 @@
 >2.2: Transistorinn er notaður til að stjórna hvenær mótorinn fer í gang. Viðnámið er notað til að stjórna magni rafmagnsins sem fer í gegn. Diodeið er notað svo að rafmagnið fari bara aðra áttina
 
 >2.3: Servo mótorinn snýst ekki frjálst heldur geta þeir bara snúist x lang (oftast 180 gráður) og er þeim stjórnað með púls en ekki stöðugum rafstraum
+
+4.4
+>1.1: L293D er notað til að stjórna mótorum og getur stjórnað tveimur mótorum í einu, driverinn ræður því hversu hratt og í hvaða átt mótorinn á að snúast. L293D er líka gott í að ruglast á hvaða driver hann er svo ég tengi vitlausann driver og það springur í hendinni á mér.
+
+>1.2: L293 er hannað til að geta stjórnað upp í 1A en L293D getur stjórnað 600mA
