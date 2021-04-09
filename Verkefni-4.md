@@ -1,0 +1,2 @@
+4.1
+> 1.1: Munurinn á rafþétti og batteríi er eftirfarandi: Batterí geyma orku á efnafræðilegan hátt, það gerir það að verkum að þær hlaðast og eyðast hægar en rafþéttar vegna þess að það tekur tíma fyrir efnin í batteríinu til að framleiða rafmagn. Hinsvegar geyma rafþéttar orku í stöðugu formi, svipað og stöðurafmagn, þetta gerir þeim kleift að hlaðast og eyðast nánast jafn fljótt og rafmagn getur ferðast, aka ljóshraða.
