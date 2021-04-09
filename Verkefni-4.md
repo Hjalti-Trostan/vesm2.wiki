@@ -21,3 +21,8 @@
 >1.1: L293D er notað til að stjórna mótorum og getur stjórnað tveimur mótorum í einu, driverinn ræður því hversu hratt og í hvaða átt mótorinn á að snúast. L293D er líka gott í að ruglast á hvaða driver hann er svo ég tengi vitlausann driver og það springur í hendinni á mér.
 
 >1.2: L293 er hannað til að geta stjórnað upp í 1A en L293D getur stjórnað 600mA
+
+4.5
+>2.1: Virkni fallsins er að stjórna hraða og átt mótorsins. Hraðinn er valinn í analogWrite commandinu og hin tvö commandin eru notuð til að finna átt mótorsins
+
+>2.2: +Vmotor (pin 8) gefur mótornum rafmagn og +V (pin 16) er notaður fyrir heila L293D driversins
